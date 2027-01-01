@@ -1,0 +1,9 @@
+# Nur lokal: Originalfotos (groß, teils nicht zur Veröffentlichung), alte Entwürfe, Sicherung
+/Fotos/
+/Backup-Original/
+/index2.html
+/styles.css
+/scripts.js
+
+.claude/
+.DS_Store
